@@ -23,4 +23,4 @@ Python · JavaScript · Git/GitHub · VSCode · LangChain · OpenAI API · n8n A
 
 ## 📬 Let’s Connect  
 I’m always open to collaborating, learning from others, or geeking out over AI and automation.  
-📫 haniyyahussain7@gmail.com ·
+📫 haniyyahussain7@gmail.com · https://www.linkedin.com/in/haniyyahussain/
